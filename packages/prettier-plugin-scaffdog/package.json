@@ -44,7 +44,7 @@
     "@scaffdog/engine": "workspace:*",
     "@scaffdog/types": "workspace:*",
     "minimatch": "^9.0.0",
-    "prettier": "3.4.2"
+    "prettier": "3.10.2"
   },
   "gitHead": "14824585829ad0b2093ef44b30f36fce3f4fd682"
 }
