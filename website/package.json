@@ -49,7 +49,7 @@
     "@types/prismjs": "1.26.5",
     "@types/react": "18.3.17",
     "@types/react-dom": "18.3.5",
-    "eslint": "9.17.0",
+    "eslint": "10.16.0",
     "eslint-config-next": "14.2.20",
     "execa": "8.0.1",
     "github-slugger": "2.0.0",
