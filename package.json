@@ -6,7 +6,7 @@
     "packages/@scaffdog/*",
     "packages/*"
   ],
-  "packageManager": "pnpm@9.15.0",
+  "packageManager": "pnpm@12.27.0",
   "scripts": {
     "build": "turbo run build --filter \"./packages/**/*\"",
     "typecheck": "turbo run typecheck --filter \"./packages/**/*\"",
